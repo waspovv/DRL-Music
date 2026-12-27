@@ -1,4 +1,4 @@
-name: Build EliteMusic APK
+name: Build DRL Music APK
 
 on:
   push:
